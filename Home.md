@@ -1,1 +1,1 @@
-Welcome to the stratasys_hack wiki!
+In this wiki we will try to gather information and notes that might be helpful for the project.
