@@ -4,5 +4,5 @@ The default temperature seems to be xxx [1]
 
 
 
-
+[1] https://www.stratasys.com/~/media/Main/Files/SDS/SR_10_P400SR_Soluble_Support/400645_0002_REV_A_EN.ashx
 [1]: https://www.stratasys.com/~/media/Main/Files/SDS/SR_10_P400SR_Soluble_Support/400645_0002_REV_A_EN.ashx
