@@ -1,6 +1,6 @@
 The support filament cartridges used in the Stratasys Dimension Elite are labeled "P400-SR" and is water soluble.
 
-The default temperature seems to be xxx
+The default temperature seems to be xxx [1]
 
 
 
