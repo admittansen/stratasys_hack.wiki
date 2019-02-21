@@ -2,7 +2,7 @@ The support filament cartridges used in the Stratasys Dimension Elite are labele
 
 The default temperature seems to be 265 degrees celcius, but rise with 30 degrees to 295 when printing the first layer. [1]
 
-With the help of a program called [MacraEX](MacraEX) the printing temperature might be altered within a certain range. [3]
+With the help of a program called [MaracaEX](MacraEX) the printing temperature might be altered within a certain range. [3]
 
 HiPS material might be usable without changing the printing temperature.
 
